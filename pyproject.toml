@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=43.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tmc"
+version = "0.1.0"
+requires-python = ">=3.9"
+description = "Third-medium contact simulation within a FEM framework"
+
+[tool.setuptools]
+packages = ["src", "src.cmsl", "src.cmsl.tmc", "src.jax_fem"]
+package-dir = {"" = "."}
