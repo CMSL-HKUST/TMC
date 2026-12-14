@@ -54,7 +54,7 @@ python examples/2D_box/main.py
 ```
 
 <p align="center">
-  <img src="images/box.gif" width="520" alt="Closed-box self-contact simulation" />
+  <img src="images/box.gif" width="760" alt="Closed-box self-contact simulation" />
 </p>
 <p align="center">
   <em>Evolution of double self-contact deformation during loading.</em>
@@ -65,7 +65,7 @@ python examples/2D_box/main.py
 Contact between four columns subjected to combined torsional and axial loading.
 
 <p align="center">
-  <img src="images/3D.png" width="680" alt="Multiple 3D columns benchmark" />
+  <img src="images/3D.png" width="520" alt="Multiple 3D columns benchmark" />
 </p>
 <p align="center">
   <em>Geometry, finite element discretization, and loading conditions.</em>
@@ -76,7 +76,7 @@ python examples/multi_rotation/main.py
 ```
 
 <p align="center">
-  <img src="images/3D.gif" width="420" alt="Contact between multiple 3D columns" />
+  <img src="images/3D.gif" width="760" alt="Contact between multiple 3D columns" />
 </p>
 <p align="center">
   <em>Contact between multiple columns during torsional and tensile loading.</em>
@@ -98,7 +98,7 @@ python examples/TO/run.py
 ```
 
 <p align="center">
-  <img src="images/TO.gif" width="520" alt="Hook topology optimization" />
+  <img src="images/TO.gif" width="760" alt="Hook topology optimization" />
 </p>
 <p align="center">
   <em>Evolution of the material layout during optimization.</em>
