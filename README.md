@@ -108,7 +108,6 @@ python examples/TO/run.py
 
 If you find this work useful, please consider citing the following paper:
 
-Wang, X., Mou, G., Xu, B., & Xue, T. (2026). Incremental Rotation Regularization for Third Medium Contact with First-Order Finite Elements. arXiv. https://arxiv.org/abs/2612.25850
 
 ```bibtex
 @article{wang2026incremental,
