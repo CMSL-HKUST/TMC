@@ -103,3 +103,18 @@ python examples/TO/run.py
 <p align="center">
   <em>Evolution of the material layout during optimization.</em>
 </p>
+
+## Citation
+
+If you find this work useful, please consider citing the following paper:
+
+Wang, X., Mou, G., Xu, B., & Xue, T. (2026). Incremental Rotation Regularization for Third Medium Contact with First-Order Finite Elements. arXiv. https://arxiv.org/abs/2612.25850
+
+```bibtex
+@article{wang2026incremental,
+  title={Incremental Rotation Regularization for Third Medium Contact with First-Order Finite Elements},
+  author={Wang, X. and Mou, G. and Xu, B. and Xue, T.},
+  journal={arXiv preprint arXiv:2612.25850},
+  year={2026},
+  url={https://arxiv.org/abs/2612.25850}
+}
